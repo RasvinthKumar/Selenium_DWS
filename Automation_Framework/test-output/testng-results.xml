@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-04T11:21:56 IST" name="Suite" finished-at="2025-08-04T11:22:57 IST" duration-ms="61655">
+    <groups>
+    </groups>
+    <test started-at="2025-08-04T11:21:56 IST" name="Test" finished-at="2025-08-04T11:22:57 IST" duration-ms="61655">
+      <class name="computers.TC_DWS_0011_Test">
+        <test-method is-config="true" signature="openBrowser()[pri:0, instance:computers.TC_DWS_0011_Test@7eac9008]" started-at="2025-08-04T11:22:41 IST" name="openBrowser" finished-at="2025-08-04T11:22:45 IST" duration-ms="4454" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method is-config="true" signature="login()[pri:0, instance:computers.TC_DWS_0011_Test@7eac9008]" started-at="2025-08-04T11:22:45 IST" name="login" finished-at="2025-08-04T11:22:47 IST" duration-ms="1945" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="clickdesktop()[pri:0, instance:computers.TC_DWS_0011_Test@7eac9008]" started-at="2025-08-04T11:22:47 IST" name="clickdesktop" finished-at="2025-08-04T11:22:48 IST" duration-ms="1031" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickdesktop -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:computers.TC_DWS_0011_Test@7eac9008]" started-at="2025-08-04T11:22:48 IST" name="logout" finished-at="2025-08-04T11:22:49 IST" duration-ms="841" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:computers.TC_DWS_0011_Test@7eac9008]" started-at="2025-08-04T11:22:49 IST" name="closeBrowser" finished-at="2025-08-04T11:22:50 IST" duration-ms="235" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- computers.TC_DWS_0011_Test -->
+      <class name="giftcards.TC_DWS_0030_Test">
+        <test-method is-config="true" signature="reportConfiguration()[pri:0, instance:giftcards.TC_DWS_0030_Test@5bda8e08]" started-at="2025-08-04T11:21:55 IST" name="reportConfiguration" finished-at="2025-08-04T11:21:56 IST" duration-ms="385" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- reportConfiguration -->
+        <test-method is-config="true" signature="openBrowser()[pri:0, instance:giftcards.TC_DWS_0030_Test@5bda8e08]" started-at="2025-08-04T11:21:56 IST" name="openBrowser" finished-at="2025-08-04T11:22:01 IST" duration-ms="5424" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method is-config="true" signature="login()[pri:0, instance:giftcards.TC_DWS_0030_Test@5bda8e08]" started-at="2025-08-04T11:22:01 IST" name="login" finished-at="2025-08-04T11:22:03 IST" duration-ms="2211" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="clickonJewelry()[pri:0, instance:giftcards.TC_DWS_0030_Test@5bda8e08]" started-at="2025-08-04T11:22:03 IST" name="clickonJewelry" finished-at="2025-08-04T11:22:04 IST" duration-ms="833" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickonJewelry -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:giftcards.TC_DWS_0030_Test@5bda8e08]" started-at="2025-08-04T11:22:04 IST" name="logout" finished-at="2025-08-04T11:22:05 IST" duration-ms="816" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:giftcards.TC_DWS_0030_Test@5bda8e08]" started-at="2025-08-04T11:22:05 IST" name="closeBrowser" finished-at="2025-08-04T11:22:05 IST" duration-ms="265" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="reportBackup()[pri:0, instance:giftcards.TC_DWS_0030_Test@5bda8e08]" started-at="2025-08-04T11:22:57 IST" name="reportBackup" finished-at="2025-08-04T11:22:58 IST" duration-ms="490" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- reportBackup -->
+      </class> <!-- giftcards.TC_DWS_0030_Test -->
+      <class name="books.TC_DWS_001_Test">
+        <test-method is-config="true" signature="openBrowser()[pri:0, instance:books.TC_DWS_001_Test@1fa121e2]" started-at="2025-08-04T11:22:23 IST" name="openBrowser" finished-at="2025-08-04T11:22:27 IST" duration-ms="4157" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method is-config="true" signature="login()[pri:0, instance:books.TC_DWS_001_Test@1fa121e2]" started-at="2025-08-04T11:22:27 IST" name="login" finished-at="2025-08-04T11:22:29 IST" duration-ms="1862" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="clickonBooks()[pri:0, instance:books.TC_DWS_001_Test@1fa121e2]" started-at="2025-08-04T11:22:29 IST" name="clickonBooks" finished-at="2025-08-04T11:22:30 IST" duration-ms="865" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickonBooks -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:books.TC_DWS_001_Test@1fa121e2]" started-at="2025-08-04T11:22:30 IST" name="logout" finished-at="2025-08-04T11:22:41 IST" duration-ms="10877" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:books.TC_DWS_001_Test@1fa121e2]" started-at="2025-08-04T11:22:41 IST" name="closeBrowser" finished-at="2025-08-04T11:22:41 IST" duration-ms="229" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- books.TC_DWS_001_Test -->
+      <class name="computers.TC_DWS_0010_Test">
+        <test-method is-config="true" signature="openBrowser()[pri:0, instance:computers.TC_DWS_0010_Test@3cd3e762]" started-at="2025-08-04T11:22:15 IST" name="openBrowser" finished-at="2025-08-04T11:22:19 IST" duration-ms="4044" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method is-config="true" signature="login()[pri:0, instance:computers.TC_DWS_0010_Test@3cd3e762]" started-at="2025-08-04T11:22:19 IST" name="login" finished-at="2025-08-04T11:22:21 IST" duration-ms="1865" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="clickonComputers()[pri:0, instance:computers.TC_DWS_0010_Test@3cd3e762]" started-at="2025-08-04T11:22:21 IST" name="clickonComputers" finished-at="2025-08-04T11:22:22 IST" duration-ms="765" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickonComputers -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:computers.TC_DWS_0010_Test@3cd3e762]" started-at="2025-08-04T11:22:22 IST" name="logout" finished-at="2025-08-04T11:22:23 IST" duration-ms="839" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:computers.TC_DWS_0010_Test@3cd3e762]" started-at="2025-08-04T11:22:23 IST" name="closeBrowser" finished-at="2025-08-04T11:22:23 IST" duration-ms="252" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- computers.TC_DWS_0010_Test -->
+      <class name="giftcards.TC_DWS_0031">
+        <test-method is-config="true" signature="openBrowser()[pri:0, instance:giftcards.TC_DWS_0031@3b0090a4]" started-at="2025-08-04T11:22:05 IST" name="openBrowser" finished-at="2025-08-04T11:22:10 IST" duration-ms="4263" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method is-config="true" signature="login()[pri:0, instance:giftcards.TC_DWS_0031@3b0090a4]" started-at="2025-08-04T11:22:10 IST" name="login" finished-at="2025-08-04T11:22:11 IST" duration-ms="1863" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="sortBy()[pri:0, instance:giftcards.TC_DWS_0031@3b0090a4]" started-at="2025-08-04T11:22:11 IST" name="sortBy" finished-at="2025-08-04T11:22:14 IST" duration-ms="2732" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sortBy -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:giftcards.TC_DWS_0031@3b0090a4]" started-at="2025-08-04T11:22:14 IST" name="logout" finished-at="2025-08-04T11:22:15 IST" duration-ms="835" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:giftcards.TC_DWS_0031@3b0090a4]" started-at="2025-08-04T11:22:15 IST" name="closeBrowser" finished-at="2025-08-04T11:22:15 IST" duration-ms="238" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- giftcards.TC_DWS_0031 -->
+      <class name="electronics.TC_DWS_0020_Test">
+        <test-method is-config="true" signature="openBrowser()[pri:0, instance:electronics.TC_DWS_0020_Test@4116aac9]" started-at="2025-08-04T11:22:50 IST" name="openBrowser" finished-at="2025-08-04T11:22:54 IST" duration-ms="4177" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method is-config="true" signature="login()[pri:0, instance:electronics.TC_DWS_0020_Test@4116aac9]" started-at="2025-08-04T11:22:54 IST" name="login" finished-at="2025-08-04T11:22:55 IST" duration-ms="1808" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="clickonElectronics()[pri:0, instance:electronics.TC_DWS_0020_Test@4116aac9]" started-at="2025-08-04T11:22:55 IST" name="clickonElectronics" finished-at="2025-08-04T11:22:56 IST" duration-ms="759" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickonElectronics -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:electronics.TC_DWS_0020_Test@4116aac9]" started-at="2025-08-04T11:22:56 IST" name="logout" finished-at="2025-08-04T11:22:57 IST" duration-ms="867" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:electronics.TC_DWS_0020_Test@4116aac9]" started-at="2025-08-04T11:22:57 IST" name="closeBrowser" finished-at="2025-08-04T11:22:57 IST" duration-ms="207" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- electronics.TC_DWS_0020_Test -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
